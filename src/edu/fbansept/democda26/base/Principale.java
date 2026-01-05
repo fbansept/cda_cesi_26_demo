@@ -1,6 +1,7 @@
 package edu.fbansept.democda26.base;
 
 import edu.fbansept.democda26.base.model.Etudiant;
+import edu.fbansept.democda26.base.model.Personne;
 
 public class Principale {
 

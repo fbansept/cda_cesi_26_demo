@@ -1,6 +1,8 @@
 package edu.fbansept.democda26.base.model;
 
 public class Personne {
+    
+    public static String[] civilitePossible = {"M","Me","Mlle",""};
 
     private String prenom;
     private String nom;
